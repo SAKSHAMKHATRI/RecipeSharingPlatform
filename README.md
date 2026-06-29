@@ -1,32 +1,63 @@
-# RecipeSharingPlatform
-# Recipe Learning & Certification Platform
+# 🍽️ Recipe Learning & Certification Platform
 
-## About the Project
-This project is a web-based Recipe Learning and Certification Platform designed to help users explore different cuisines and learn how to cook them through structured courses.
+**Live Demo:** https://recipesharingplatform-1.onrender.com
 
-## Features
-- Explore multiple cuisines (Indian, Italian, Chinese, Mexican, Pastry, Ramen)
-- Course enrollment system
-- Step-by-step learning modules
-- Certificate generation after course completion
-- User-friendly interface
+## 📖 About the Project
 
-## Technologies Used
-- Python
-- Django
-- HTML
-- CSS
-- SQLite
+Recipe Learning & Certification Platform is a full-stack Django web application that allows users to explore cuisines from around the world, enroll in cooking courses, learn recipes step-by-step, and earn a personalized certificate upon successful completion.
 
-## How It Works
-1. Users browse cuisine categories
-2. Enroll in a cooking course
-3. Learn step-by-step recipes
-4. Enter their name after completion
-5. Download the generated certificate
+The platform provides an engaging learning experience with a clean and responsive interface, making cooking education simple and interactive.
 
-## Future Improvements
-- User authentication
-- Video tutorials
-- Progress tracking
-- Online assessments
+## ✨ Features
+
+* 🍛 Explore multiple cuisines (Indian, Italian, Chinese, Mexican, Pastry & Ramen)
+* 📚 Structured recipe learning courses
+* 📝 Course enrollment system
+* 👨‍🍳 Step-by-step cooking instructions
+* 🏆 Automatic certificate generation with the user's name
+* 📱 Responsive and user-friendly interface
+* 🎨 Clean UI with organized navigation
+
+## 🛠️ Tech Stack
+
+* Python
+* Django
+* HTML5
+* CSS3
+* SQLite
+* ReportLab (Certificate Generation)
+* WhiteNoise (Static File Handling)
+* Gunicorn (Production Server)
+
+## 🚀 Live Demo
+
+https://recipesharingplatform-1.onrender.com
+
+## ⚙️ Installation
+
+```bash
+git clone https://github.com/SAKSHAMKHATRI/RecipeSharingPlatform.git
+cd RecipeSharingPlatform
+
+python -m venv .venv
+source .venv/bin/activate   # macOS/Linux
+
+pip install -r requirements.txt
+
+python manage.py migrate
+python manage.py runserver
+```
+
+## 📌 Future Enhancements
+
+* User Authentication & Profiles
+* Video-Based Learning
+* Progress Tracking Dashboard
+* Quiz & Assessment System
+* Recipe Search & Filtering
+* Reviews & Ratings
+* Email Certificate Delivery
+
+## 👨‍💻 Author
+
+**Saksham Khatri**
